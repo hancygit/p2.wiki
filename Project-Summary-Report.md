@@ -1,2 +1,0 @@
-For Average Waiting Time:
-
